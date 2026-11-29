@@ -17,7 +17,7 @@
     details > summary { list-style: none; }
     details > summary::-webkit-details-marker { display: none; }
 
-    /* v1.4.1: compact mobile banner; desktop unchanged. */
+    /* v1.4.2: compact mobile banner; desktop unchanged. */
     .tq-header { background: linear-gradient(110deg,#e1f1fe,#f2f8fd 48%,#d8edfe); border-bottom: 2px solid #94a9c2; }
     .tq-header-inner { box-sizing: border-box; width: 100%; max-width: 1200px; margin: 0 auto; }
     .tq-picture { display:block; width:100%; max-width:1120px; margin:0 auto; }
@@ -30,15 +30,16 @@
     .tq-actions .tq-library { background:#fff; color:#3730a3; border-color:#4338ca; }
     .tq-actions .btn:focus-visible { outline:3px solid #2563eb; outline-offset:2px; }
     .tq-actions #libCount { background:#0f172a; color:#fff; border-radius:5px; padding:2px 5px; font-size:11px; line-height:1.2; }
-    @media (max-width:600px) {
-      .tq-picture { max-width:320px; }
-      .tq-art { aspect-ratio:1/1; height:auto; object-fit:cover; object-position:center 15%; }
-      .tq-toolbar { flex-direction:column; padding:8px 10px 7px; gap:5px; }
+        @media (max-width:600px) {
+      .tq-picture { max-width:none; }
+      .tq-art { width:100%; height:260px; object-fit:cover; object-position:center 6%; }
+      .tq-toolbar { flex-direction:column; padding:6px 10px 6px; gap:4px; }
       .tq-actions { width:100%; max-width:400px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.28fr) minmax(0,.8fr); gap:6px; }
       .tq-actions .btn { padding:7px 3px; min-width:0; font-size:13px; gap:3px; }
       .tq-version { position:static; font-size:10px; align-self:flex-end; }
     }
-    @media (max-width:360px) { .tq-picture { max-width:290px; } .tq-actions .btn { font-size:12px; gap:2px; } }
+    @media (max-width:420px) { .tq-art { height:235px; object-position:center 5%; } }
+    @media (max-width:360px) { .tq-art { height:215px; object-position:center 4%; } .tq-actions .btn { font-size:12px; gap:2px; } }
     @media (max-width:300px) { .tq-actions { grid-template-columns:1fr; } }
   </style>
   <style type="text/tailwindcss">
@@ -73,7 +74,7 @@
           <button id="libraryBtn" type="button" class="btn btn-outline tq-library">📚 マイクイズ <span id="libCount" class="rounded-md bg-slate-900 text-white text-[11px] px-1.5 py-0.5">0</span></button>
           <button id="settingsBtn" type="button" class="btn btn-dark">⚙ 設定</button>
         </div>
-      <span class="tq-version">v1.4.1</span>
+      <span class="tq-version">v1.4.2</span>
     </div>
   </header>
 
